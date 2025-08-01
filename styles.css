@@ -1,0 +1,57 @@
+body {
+    font-family: poppins, sans-serif;
+    background-color: #c9cccf;
+    height: 100vh;
+    display: flex;
+    justify-content: center;    
+    align-items: center;
+
+}
+.tarjeta {
+    background-color: #a299a8;
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+.tarjeta h1 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #000136;
+    
+}
+.tarjeta h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #000136;
+}
+.btn-Aumentar { 
+    background-color: #6e3d15;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
+.btn-Disminuir { 
+    background-color: #12073f;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
+.btn-Restablecer { 
+    background-color: #3d6e15;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
